@@ -1,0 +1,16 @@
+{
+  "name": "qeda-demo",
+  "version": "1.0.0",
+  "description": "A tiny app to demo a deploy on Qeda: GitHub to live URL, with PostgreSQL.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}
